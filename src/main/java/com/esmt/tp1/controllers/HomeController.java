@@ -11,7 +11,7 @@ import org.springframework.web.bind.annotation.RequestParam;
 @RequestMapping("/home")
 class HomeController{
 
-    @GetMapping("/welcome")
+    @Mapping("/welcome")
 public String welcome(){
 
     return "home";
